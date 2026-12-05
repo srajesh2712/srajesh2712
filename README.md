@@ -20,3 +20,5 @@ My background is in software and data engineering in industry. I build reliable,
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--3979--2360-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-3979-2360)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-srajesh27-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srajesh27/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-rajeshsubramanian27-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/rajeshsubramanian27)
+[![Website](https://img.shields.io/badge/Website-srajesh2712.github.io-555?logo=hugo&logoColor=white)](https://srajesh2712.github.io/)
