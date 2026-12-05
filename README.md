@@ -13,7 +13,7 @@ My background is in software and data engineering in industry. I build reliable,
 
 ### Selected work
 
-- **[Distributed Sentinel-1 SAR processing](https://github.com/srajesh2712/bigdata-proj-backend):** MSc dissertation. A reproducible pipeline that preprocesses Sentinel-1 GRD scenes (SNAP, Spark, Dask) and compares distributed processing of GeoTIFF and Zarr data on a Dockerised Hadoop, Spark and Dask stack.
+- **[Distributed Sentinel-1 SAR processing](https://github.com/srajesh2712/sentinel1-sar-distributed-processing):** MSc dissertation. A reproducible pipeline that preprocesses Sentinel-1 GRD scenes (SNAP, Spark, Dask) and compares distributed processing of GeoTIFF and Zarr data on a Dockerised Hadoop, Spark and Dask stack.
 - **[Portfolio](https://github.com/srajesh2712/portfolio):** smaller projects, including a graph neural network recommender (LightGCN), FastAPI services on Azure and a Go gRPC chat app.
 
 ### Links
